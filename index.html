@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="لافستا - تجربة طعام مميزة وأطباق طازجة بأجواء راقية.">
+  <meta name="theme-color" content="#101b2b">
+  <title>LAVISTA | مطعم لافستا</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="top-strip">تجربة طعام مختلفة تبدأ من هنا <span>✦</span> يومياً من 12 ظهراً حتى 11 مساءً</div>
+
+  <header class="site-header" id="top">
+    <a class="brand" href="#top" aria-label="لافستا - الرئيسية">
+      <span class="brand-mark">L</span>
+      <span><strong>LAVISTA</strong><small>مطعم ومذاق راقٍ</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="#top">الرئيسية</a>
+      <a href="#about">قصتنا</a>
+      <a href="#menu">قائمة الطعام</a>
+      <a href="#gallery">الأجواء</a>
+      <a href="#contact">تواصل معنا</a>
+    </nav>
+    <a class="header-cta" href="#menu">اكتشف القائمة <span>←</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> نكهات تُصنع بشغف</p>
+        <h1>كل طبق<br><em>يحكي حكاية.</em></h1>
+        <p class="hero-copy">مكونات طازجة، وصفات محضّرة بعناية، وأجواء تجعل كل زيارة ذكرى جميلة.</p>
+        <div class="hero-actions">
+          <a class="btn btn-gold" href="#menu">استكشف قائمة الطعام</a>
+          <a class="text-link" href="#about">اكتشف قصتنا <span>←</span></a>
+        </div>
+        <div class="hero-note"><span class="note-line"></span><span>طازج يومياً · مذاق لا يُنسى</span></div>
+      </div>
+      <div class="hero-badge"><strong>100%</strong><span>شغف<br>بالطعم</span></div>
+    </section>
+
+    <section class="intro section-wrap" id="about">
+      <div class="intro-image">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=1000&q=85" alt="طاولة طعام أنيقة في مطعم">
+        <div class="image-caption"><span>من مطبخنا إلى مائدتكم</span><b>✦</b></div>
+      </div>
+      <div class="intro-copy">
+        <p class="eyebrow dark"><span></span> أهلاً بكم في لافستا</p>
+        <h2>نؤمن أن الطعام<br>أكثر من <em>مجرد وجبة.</em></h2>
+        <p>في لافستا نجمع بين جودة المكونات، وحب التفاصيل، وكرم الضيافة. نُحضّر أطباقنا بعناية لنقدم لكم تجربة دافئة في كل مرة.</p>
+        <div class="stats">
+          <div><strong>طازج</strong><span>كل يوم</span></div>
+          <div><strong>بشغف</strong><span>في كل طبق</span></div>
+          <div><strong>ببساطة</strong><span>كما تحبون</span></div>
+        </div>
+        <a class="under-link" href="#contact">تعرفوا علينا أكثر <span>←</span></a>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <p class="eyebrow"><span></span> اختياراتنا لكم</p>
+        <h2>قائمة <em>لافستا</em></h2>
+        <p>أطباق مختارة بمكونات طازجة ولمسة خاصة من مطبخنا.</p>
+      </div>
+      <div class="filters" role="group" aria-label="تصفية قائمة الطعام">
+        <button class="filter-btn active" data-filter="all">الكل</button>
+        <button class="filter-btn" data-filter="main">الأطباق الرئيسية</button>
+        <button class="filter-btn" data-filter="pizza">بيتزا</button>
+        <button class="filter-btn" data-filter="dessert">حلويات</button>
+      </div>
+      <div class="menu-grid">
+        <article class="dish-card" data-category="main">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=800&q=85" alt="طبق لحم مشوي"><span class="dish-tag">اختيار الشيف</span></div>
+          <div class="dish-info"><div><h3>ستيك لافستا</h3><p>لحم مشوي مع خضار موسمية وصلصة خاصة.</p></div><strong class="price">₪ 58</strong></div>
+          <button class="add-btn" data-name="ستيك لافستا" data-price="58">أضف للطلب <span>＋</span></button>
+        </article>
+        <article class="dish-card" data-category="pizza">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=85" alt="بيتزا طازجة"><span class="dish-tag">الأكثر طلباً</span></div>
+          <div class="dish-info"><div><h3>بيتزا مارغريتا</h3><p>صلصة طماطم، جبنة موزاريلا، ريحان طازج.</p></div><strong class="price">₪ 36</strong></div>
+          <button class="add-btn" data-name="بيتزا مارغريتا" data-price="36">أضف للطلب <span>＋</span></button>
+        </article>
+        <article class="dish-card" data-category="main">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=800&q=85" alt="طبق دجاج مع الخضار"></div>
+          <div class="dish-info"><div><h3>دجاج الأعشاب</h3><p>صدر دجاج متبل بالأعشاب مع بطاطا مشوية.</p></div><strong class="price">₪ 44</strong></div>
+          <button class="add-btn" data-name="دجاج الأعشاب" data-price="44">أضف للطلب <span>＋</span></button>
+        </article>
+        <article class="dish-card" data-category="dessert">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?auto=format&fit=crop&w=800&q=85" alt="قطعة كيك بالشوكولاتة"></div>
+          <div class="dish-info"><div><h3>كيكة الشوكولاتة</h3><p>كيك غني بالشوكولاتة مع كريمة ناعمة.</p></div><strong class="price">₪ 22</strong></div>
+          <button class="add-btn" data-name="كيكة الشوكولاتة" data-price="22">أضف للطلب <span>＋</span></button>
+        </article>
+        <article class="dish-card" data-category="pizza">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1571407970349-bc81e7e96d47?auto=format&fit=crop&w=800&q=85" alt="بيتزا بالخضار"></div>
+          <div class="dish-info"><div><h3>بيتزا الخضار</h3><p>خضار طازجة وجبنة وصوص لافستا.</p></div><strong class="price">₪ 39</strong></div>
+          <button class="add-btn" data-name="بيتزا الخضار" data-price="39">أضف للطلب <span>＋</span></button>
+        </article>
+        <article class="dish-card" data-category="dessert">
+          <div class="dish-image"><img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=800&q=85" alt="حلوى مع الفراولة"></div>
+          <div class="dish-info"><div><h3>حلوى الفراولة</h3><p>كريمة خفيفة وفراولة طازجة.</p></div><strong class="price">₪ 19</strong></div>
+          <button class="add-btn" data-name="حلوى الفراولة" data-price="19">أضف للطلب <span>＋</span></button>
+        </article>
+      </div>
+      <p class="menu-disclaimer">هذه قائمة تجريبية لمعرض الأعمال؛ الأسعار والأطباق قابلة للتعديل حسب المطعم.</p>
+    </section>
+
+    <section class="quote-banner">
+      <div class="quote-inner"><span class="quote-mark">“</span><p>اللحظات الجميلة تبدأ حول مائدة تجمع من نحب.</p><span class="quote-sub">LAVISTA · MADE WITH PASSION</span></div>
+    </section>
+
+    <section class="gallery-section section-wrap" id="gallery">
+      <div class="section-heading">
+        <p class="eyebrow dark"><span></span> أجواء لافستا</p>
+        <h2>تفاصيل تصنع <em>الفرق</em></h2>
+        <p>مساحة هادئة، تفاصيل أنيقة، ووقت تستمتعون به.</p>
+      </div>
+      <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=1000&q=85" alt="أجواء مطعم أنيقة">
+        <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=800&q=85" alt="جلسة طعام">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=85" alt="مائدة مجهزة">
+      </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="contact-copy">
+        <p class="eyebrow"><span></span> يسعدنا لقاؤكم</p>
+        <h2>مائدتكم<br><em>بانتظاركم.</em></h2>
+        <p>زورونا لقضاء وقت جميل وتجربة أطباقنا. يسعدنا استقبال استفساراتكم.</p>
+        <div class="contact-details">
+          <div><span>⌖</span><p><b>العنوان</b><small>أضف عنوان المطعم هنا</small></p></div>
+          <div><span>◷</span><p><b>ساعات العمل</b><small>يومياً · 12:00 ظهراً – 11:00 مساءً</small></p></div>
+          <div><span>☎</span><p><b>الهاتف</b><small>أضف رقم التواصل هنا</small></p></div>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <h3>أرسلوا لنا رسالة</h3>
+        <p>املأ النموذج وسنظهر لك ملخص الرسالة لتجهيزه للإرسال.</p>
+        <label for="visitorName">الاسم</label>
+        <input id="visitorName" name="name" type="text" placeholder="اكتب اسمك" required>
+        <label for="visitorPhone">رقم الهاتف</label>
+        <input id="visitorPhone" name="phone" type="tel" placeholder="رقم للتواصل">
+        <label for="visitorMessage">رسالتك</label>
+        <textarea id="visitorMessage" name="message" rows="4" placeholder="كيف يمكننا مساعدتك؟" required></textarea>
+        <button class="btn btn-gold" type="submit">تجهيز الرسالة <span>←</span></button>
+        <p class="form-feedback" id="formFeedback" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="#top"><span class="brand-mark">L</span><span><strong>LAVISTA</strong><small>مطعم ومذاق راقٍ</small></span></a>
+    <p>نكهات تُصنع بشغف، وذكريات تدوم.</p>
+    <small>© <span id="year"></span> LAVISTA. نموذج تجريبي من Fathi Web Studio.</small>
+    <a class="back-top" href="#top">↑</a>
+  </footer>
+
+  <aside class="cart-panel" id="cartPanel" aria-live="polite">
+    <div><span>طلبك التجريبي</span><strong id="cartCount">0</strong></div>
+    <p id="cartItems">لم تضف أي طبق بعد.</p>
+    <strong id="cartTotal">المجموع: ₪ 0</strong>
+    <button id="clearCart" type="button">إفراغ الطلب</button>
+  </aside>
+</body>
+</html>
